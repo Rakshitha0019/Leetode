@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Rakshitha0019/Leetode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Rakshitha0019/Leetode/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Rakshitha0019/Leetode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2404-most-frequent-even-element](https://github.com/Rakshitha0019/Leetode/tree/master/2404-most-frequent-even-element) |
 | [2460-apply-operations-to-an-array](https://github.com/Rakshitha0019/Leetode/tree/master/2460-apply-operations-to-an-array) |
 | [2974-minimum-number-game](https://github.com/Rakshitha0019/Leetode/tree/master/2974-minimum-number-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Rakshitha0019/Leetode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Rakshitha0019/Leetode/tree/master/0202-happy-number) |
+| [2404-most-frequent-even-element](https://github.com/Rakshitha0019/Leetode/tree/master/2404-most-frequent-even-element) |
 | [3731-find-missing-elements](https://github.com/Rakshitha0019/Leetode/tree/master/3731-find-missing-elements) |
 ## Enumeration
 |  |
@@ -185,4 +187,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Rakshitha0019/Leetode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+## Counting
+|  |
+| ------- |
+| [2404-most-frequent-even-element](https://github.com/Rakshitha0019/Leetode/tree/master/2404-most-frequent-even-element) |
 <!---LeetCode Topics End-->
